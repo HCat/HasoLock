@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="21701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="01J-lp-oVM">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21678"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="EHf-IW-A2E">
+            <objects>
+                <viewController id="01J-lp-oVM" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="FZI-mP-eBu"/>
+                        <viewControllerLayoutGuide type="bottom" id="9Vf-IR-aNc"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="Ze5-6b-2t3">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="launch_background" translatesAutoresizingMaskIntoConstraints="NO" id="nd4-lb-Hcn">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="华数（厦门）信息有限公司" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cVe-Zk-QxR">
+                                <rect key="frame" x="129" y="807" width="156" height="15"/>
+                                <fontDescription key="fontDescription" name="Helvetica" family="Helvetica" pointSize="13"/>
+                                <color key="textColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="deviceRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="launch_left" translatesAutoresizingMaskIntoConstraints="NO" id="d7E-AD-mF4">
+                                <rect key="frame" x="136.5" y="122" width="141" height="114"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="launch_right" translatesAutoresizingMaskIntoConstraints="NO" id="0Bh-zq-eI3">
+                                <rect key="frame" x="0.0" y="485" width="414" height="199"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="launch_title" translatesAutoresizingMaskIntoConstraints="NO" id="knQ-Ad-66y">
+                                <rect key="frame" x="105.5" y="761" width="203" height="31"/>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="9Vf-IR-aNc" firstAttribute="top" secondItem="cVe-Zk-QxR" secondAttribute="bottom" constant="40" id="9is-GX-0Jb"/>
+                            <constraint firstItem="0Bh-zq-eI3" firstAttribute="left" secondItem="Ze5-6b-2t3" secondAttribute="left" id="AlY-VH-7bO"/>
+                            <constraint firstItem="d7E-AD-mF4" firstAttribute="centerX" secondItem="Ze5-6b-2t3" secondAttribute="centerX" id="BBd-yN-toA"/>
+                            <constraint firstItem="cVe-Zk-QxR" firstAttribute="top" secondItem="knQ-Ad-66y" secondAttribute="bottom" constant="15" id="IzM-oz-d1G"/>
+                            <constraint firstItem="cVe-Zk-QxR" firstAttribute="centerX" secondItem="Ze5-6b-2t3" secondAttribute="centerX" id="Jyl-sH-1GE"/>
+                            <constraint firstAttribute="bottom" secondItem="nd4-lb-Hcn" secondAttribute="bottom" id="MUD-mh-xWW"/>
+                            <constraint firstItem="d7E-AD-mF4" firstAttribute="centerY" secondItem="Ze5-6b-2t3" secondAttribute="centerY" multiplier="1:2.5" id="N1s-QS-Wuy"/>
+                            <constraint firstItem="0Bh-zq-eI3" firstAttribute="centerY" secondItem="Ze5-6b-2t3" secondAttribute="centerY" multiplier="3:2.3" id="WEu-vW-cYj"/>
+                            <constraint firstItem="nd4-lb-Hcn" firstAttribute="leading" secondItem="Ze5-6b-2t3" secondAttribute="leading" id="i3r-WW-2rq"/>
+                            <constraint firstItem="nd4-lb-Hcn" firstAttribute="top" secondItem="Ze5-6b-2t3" secondAttribute="top" id="mCM-KE-TYb"/>
+                            <constraint firstAttribute="right" secondItem="0Bh-zq-eI3" secondAttribute="right" id="nbw-FU-faX"/>
+                            <constraint firstItem="knQ-Ad-66y" firstAttribute="centerX" secondItem="cVe-Zk-QxR" secondAttribute="centerX" id="vQt-oa-wcd"/>
+                            <constraint firstAttribute="trailing" secondItem="nd4-lb-Hcn" secondAttribute="trailing" id="xHB-Tj-OUT"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="iYj-Kq-Ea1" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="52.173913043478265" y="374.18478260869568"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="launch_background" width="376" height="668"/>
+        <image name="launch_left" width="141" height="114"/>
+        <image name="launch_right" width="375" height="199"/>
+        <image name="launch_title" width="203" height="31"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
